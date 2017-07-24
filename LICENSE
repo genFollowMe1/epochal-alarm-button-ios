@@ -1,0 +1,6 @@
+Copyright (c) 2017-2019 Igor Sokurenko. All rights reserved.
+
+This repository publishes the public Objective-C interface headers, sensor telemetry
+architecture, and dual-channel alert dispatch specification for Epochal Alarm Button (iOS).
+Core implementation files (.m), server dispatch endpoints, and anti-tamper heuristics remain
+closed-source to protect end-user physical safety and prevent signal-spoofing abuse.
